@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AuraGallery | Modern Image Gallery</title>
+
+    <meta name="description"
+          content="AuraGallery is a responsive and interactive image gallery built with HTML, CSS and JavaScript.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            <span>AuraGallery</span>
+        </div>
+
+        <div class="header-actions">
+
+            <button id="themeBtn"
+                    class="icon-btn"
+                    aria-label="Toggle theme">
+                ☀️
+            </button>
+
+            <button id="favoritesBtn"
+                    class="favorites-btn">
+                ♡ Favorites
+                <span id="favoriteCount">0</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">VISUAL COLLECTION</p>
+
+            <h1>
+                Explore the world
+                <span>through images.</span>
+            </h1>
+
+            <p class="hero-text">
+                Discover beautiful moments, places and nature
+                through a clean and interactive gallery experience.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTROLS ================= -->
+
+    <section class="gallery-controls">
+
+        <!-- Search -->
+
+        <div class="search-box">
+
+            <span>⌕</span>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search images..."
+                autocomplete="off"
+            >
+
+        </div>
+
+
+        <!-- Categories -->
+
+        <div class="categories">
+
+            <button class="filter-btn active"
+                    data-category="all">
+                All
+            </button>
+
+            <button class="filter-btn"
+                    data-category="nature">
+                Nature
+            </button>
+
+            <button class="filter-btn"
+                    data-category="travel">
+                Travel
+            </button>
+
+            <button class="filter-btn"
+                    data-category="architecture">
+                Architecture
+            </button>
+
+            <button class="filter-btn"
+                    data-category="animals">
+                Animals
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GALLERY ================= -->
+
+    <main>
+
+        <div id="gallery"
+             class="gallery">
+
+            <!-- Images are generated dynamically by JavaScript -->
+
+        </div>
+
+
+        <div id="emptyState"
+             class="empty-state hidden">
+
+            <div class="empty-icon">⌕</div>
+
+            <h2>No images found</h2>
+
+            <p>
+                Try another search or category.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= LIGHTBOX ================= -->
+
+    <div id="lightbox"
+         class="lightbox hidden">
+
+        <button id="closeLightbox"
+                class="lightbox-close"
+                aria-label="Close">
+            ×
+        </button>
+
+
+        <button id="previousBtn"
+                class="navigation-btn previous"
+                aria-label="Previous image">
+            ‹
+        </button>
+
+
+        <div class="lightbox-content">
+
+            <img id="lightboxImage"
+                 src=""
+                 alt="Selected image">
+
+            <div class="lightbox-info">
+
+                <div>
+
+                    <p id="lightboxCategory">
+                        Category
+                    </p>
+
+                    <h2 id="lightboxTitle">
+                        Image Title
+                    </h2>
+
+                </div>
+
+                <button id="lightboxFavorite"
+                        class="favorite-large">
+                    ♡
+                </button>
+
+            </div>
+
+            <div class="image-counter">
+
+                <span id="currentImage">
+                    1
+                </span>
+
+                /
+                
+                <span id="totalImages">
+                    1
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <button id="nextBtn"
+                class="navigation-btn next"
+                aria-label="Next image">
+            ›
+        </button>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 AuraGallery
+        </p>
+
+        <p>
+            Built with HTML • CSS • JavaScript
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
